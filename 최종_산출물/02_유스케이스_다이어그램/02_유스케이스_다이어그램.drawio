@@ -158,7 +158,7 @@
         <mxCell id="UC1-41" value="점선 테두리는 미구현 설계안이다. UI A01~A03은 가입 입력, 내 정보 수정과 비활성화 절차를 제안한 화면이다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
         </mxCell>
-        <mxCell id="UC1-42" value="01    /    05" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="UC1-42" value="01    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
         </mxCell>
       </root>
@@ -328,7 +328,7 @@
         <mxCell id="UC2-42" value="목록에는 본인의 완성작만 노출된다. 전체 작업 범위와 작성자 표시는 WBS 7.1에서 보완한다. 영구 삭제에는 별도의 전체 목록 확인이 필요하다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
         </mxCell>
-        <mxCell id="UC2-43" value="02    /    05" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="UC2-43" value="02    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
         </mxCell>
       </root>
@@ -498,7 +498,7 @@
         <mxCell id="UC3-42" value="대본형 프로젝트는 컷별 사진을 직접 선택할 수 있다. 사진 생성 기능은 제공자 설정에 따라 달라지며, 생성 후보는 사용자가 선택한 뒤에 반영된다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
         </mxCell>
-        <mxCell id="UC3-43" value="03    /    05" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="UC3-43" value="03    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
         </mxCell>
       </root>
@@ -662,7 +662,7 @@
         <mxCell id="UC4-42" value="관리자는 일일 한도를 적용받지 않는다. UC 25는 로컬 모드에서 API를 제공한다. 홈 화면에서 직접 실행할 수 있는 경로는 확인되지 않았다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
         </mxCell>
-        <mxCell id="UC4-43" value="04    /    05" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="UC4-43" value="04    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
         </mxCell>
       </root>
@@ -685,7 +685,7 @@
         <mxCell id="UC5-4" value="타임라인 편집과 결과 저장" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=34;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="48" y="69" width="1584" height="46" as="geometry"/>
         </mxCell>
-        <mxCell id="UC5-5" value="완성한 프로젝트를 열어 장면과 자막을 직접 편집하거나 대화로 변경을 요청한다. 적용하려는 내용을 확인한 후 결과를 저장한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=19;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="UC5-5" value="완성한 프로젝트에서 장면과 자막을 직접 편집하거나 대화로 변경을 요청한다. 편집본을 파일로 저장하거나 YouTube 쇼츠로 올릴 수 있다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=19;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="119" width="1584" height="28" as="geometry"/>
         </mxCell>
         <mxCell id="UC5-6" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;" vertex="1" parent="1">
@@ -811,10 +811,186 @@
         <mxCell id="UC5-38" value="" style="rounded=0;html=0;fillColor=#A8B6C3;strokeColor=none;strokeWidth=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1112" width="1584" height="1" as="geometry"/>
         </mxCell>
-        <mxCell id="UC5-39" value="편집 기본 명령은 브라우저가 해석한다. 외부 AI 제안은 서버 설정과 요청별 동의가 필요하다. 출력 기록은 로컬 모드에서만 제공된다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+        <mxCell id="UC5-39" value="기본 명령은 브라우저가 해석한다. 외부 AI 편집 제안에는 동의가 필요하다. 로컬 모드에서는 출력 기록을 제공한다. 쇼츠 업로드는 다음 쪽에서 설명한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
           <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
         </mxCell>
-        <mxCell id="UC5-40" value="05    /    05" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="UC5-40" value="05    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="06  YouTube 쇼츠" id="UC6">
+    <mxGraphModel dx="1680" dy="1188" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1188" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="UC6-1" value="HYPE  VIDEO  STUDIO      /      SSAFY     자율 도메인" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#205982;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="23" width="970" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-2" value="02     USE CASE DIAGRAM          /          2026. 12. 23." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#205982;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="990" y="23" width="642" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-3" value="" style="rounded=0;html=0;fillColor=#203B56;strokeColor=none;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="57" width="1584" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-4" value="YouTube 채널 연결과 쇼츠 업로드" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=34;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="48" y="69" width="1584" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-5" value="편집기에서 쇼츠 업로드를 요청한다. 3분 이내의 세로 또는 정사각형 영상만 지원하며 업로드 전까지 취소할 수 있다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=19;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="119" width="1584" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-6" value="" style="rounded=0;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="239" y="177" width="1199" height="846" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-7" value="Hype Video Studio     /     YouTube 쇼츠" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=21;fontColor=#203B56;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="263" y="190" width="800" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-8" value="«include»   항상 수행하는 기능을 가리킨다.                    «extend»   조건에 따라 기능이 추가되는 기본 사용 사례를 가리킨다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="1041" width="1340" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="owner" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;strokeColor=#2D3D51;fillColor=#FFFFFF;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="100" y="545" width="52" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-9" value="작업 소유자" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="34" y="654" width="184" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-10" value="로그인 사용자" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="683" width="182" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="google" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;strokeColor=#2D3D51;fillColor=#FFFFFF;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="1515" y="280" width="52" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-11" value="Google" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1449" y="389" width="184" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-12" value="OAuth 2.0" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="418" width="182" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="openai" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;strokeColor=#2D3D51;fillColor=#FFFFFF;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="1515" y="545" width="52" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-13" value="OpenAI" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1449" y="654" width="184" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-14" value="제목과 설명 생성" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="683" width="182" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="youtube" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;strokeColor=#2D3D51;fillColor=#FFFFFF;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="1515" y="818" width="52" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-15" value="YouTube" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#172337;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1449" y="927" width="184" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-16" value="YouTube Data API" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="956" width="182" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-27" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="330.0" y="275.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-17" value="UC 27    채널 연결" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-27">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-18" value="F1328    ·    UI 12, 21" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-27">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-authorize" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="922.0" y="275.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-19" value="채널 권한 확인" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-authorize">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-20" value="채널 조회와 동영상 업로드" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-authorize">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-28" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="330.0" y="540.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-21" value="UC 28    쇼츠 정보 검토" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-28">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-22" value="F1328    ·    UI 22" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-28">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-copy" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="922.0" y="540.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-23" value="제목과 설명 제안" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-copy">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-24" value="영상의 장면과 자막을 참고" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-copy">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-29" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="330.0" y="813.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-25" value="UC 29    업로드 승인" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-29">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-26" value="F1328    ·    UI 22, 23" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-29">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc-send" value="" style="ellipse;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#2D3D51;strokeWidth=2;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="922.0" y="813.0" width="390" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-27" value="최종 영상 전송" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=20;fontColor=#2D3D51;fontStyle=1;" vertex="1" parent="uc-send">
+          <mxGeometry x="5" y="16" width="380" height="43" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-28" value="FHD 렌더링 후 채널에 업로드" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=16.5;fontColor=#47596B;fontStyle=0;" vertex="1" parent="uc-send">
+          <mxGeometry x="6" y="57" width="378" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e29" edge="1" source="owner" target="uc-27" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.33;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e30" edge="1" source="uc-27" target="uc-authorize" value="«include»" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.7;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=5 4;endArrow=open;endSize=10;endFill=0;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e31" edge="1" source="uc-authorize" target="google" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e32" edge="1" source="owner" target="uc-28" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.33;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e33" edge="1" source="uc-28" target="uc-copy" value="«include»" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.7;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=5 4;endArrow=open;endSize=10;endFill=0;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e34" edge="1" source="uc-copy" target="openai" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e35" edge="1" source="owner" target="uc-29" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.33;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e36" edge="1" source="uc-29" target="uc-send" value="«include»" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.7;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;dashed=1;dashPattern=5 4;endArrow=open;endSize=10;endFill=0;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-e37" edge="1" source="uc-send" target="youtube" value="" style="edgeStyle=none;rounded=0;html=0;strokeWidth=1.65;strokeColor=#2D3D51;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=1;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;labelBackgroundColor=#FFFFFF;" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-38" value="연결된 채널이 없거나 권한이 만료되면 다시 연결한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="285" y="410" width="485" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-39" value="로그인한 세션에서 사용할 채널 이름을 확인한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="872" y="410" width="491" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-40" value="문구와 공개 범위, 아동용 및 합성 여부를 확인한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="283" y="675" width="489" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-41" value="첫 제안 생성에 실패하면 편집 정보로 초안을 만든다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="870" y="675" width="494" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-42" value="‘승인하고 업로드’를 누른 경우에만 영상을 전송한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="946" width="495" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-43" value="완료하면 편집 대화에 ‘YouTube에서 보기’를 표시한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="866" y="946" width="501" height="31" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-44" value="" style="rounded=0;html=0;fillColor=#A8B6C3;strokeColor=none;strokeWidth=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="1112" width="1584" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-45" value="제안을 받은 뒤 영상이 바뀌면 새 제안을 받아야 한다. 전송 결과가 불확실할 때는 YouTube Studio에서 게시 여부를 먼저 확인한다." style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="1124" width="1445" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="UC6-46" value="06    /    06" style="text;html=0;spacing=0;whiteSpace=nowrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Apple SD Gothic Neo;fontSize=17;fontColor=#47596B;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1500" y="1124" width="132" height="30" as="geometry"/>
         </mxCell>
       </root>
