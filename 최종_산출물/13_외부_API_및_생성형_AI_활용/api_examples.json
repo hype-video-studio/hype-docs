@@ -1,0 +1,354 @@
+{
+  "안내": "백엔드 8dc0b92로 검토한 모의 예시다. 모든 ID, 시간, 문구, 전송 결과는 설명용이다. 실제 유료 호출과 게시를 수행하지 않았다. 인증 헤더와 세션별 값은 생략했다. {id}는 create.response.id로 대체한다. request와 response는 본문이고 Output으로 끝나는 필드는 서버가 모델 출력을 해석한 예다. 이벤트는 일부만 발췌했다.",
+  "create": {
+    "method": "POST",
+    "path": "/api/flows",
+    "request": {
+      "prompt": "해운대해수욕장의 아침을 30초 세로 영상으로 만들어 줘."
+    },
+    "status": 201,
+    "response": {
+      "id": "00000000-0000-4000-8000-000000000005"
+    }
+  },
+  "planning": {
+    "method": "POST",
+    "path": "/api/flows/{id}/ideas?stream=true",
+    "request": {
+      "previous": "해운대해수욕장의 아침을 30초 세로 영상으로 만들어 줘.",
+      "message": "",
+      "count": 0
+    },
+    "routingOutput": {
+      "answer": "잔잔한 파도에서 시작해 아침 햇살이 비치는 모래사장으로 이어갈게요.",
+      "action": "TRAVEL",
+      "topic": "부산 해운대해수욕장의 아침을 담는 30초 세로 영상"
+    },
+    "pitchOutput": {
+      "summary": "해변의 파도와 모래 위 발자국을 한 기획안에 담았습니다.",
+      "ideas": [
+        {
+          "keyword": "해운대",
+          "title": "해운대의 첫 물결",
+          "hook": "파도가 발자국 하나를 지우는 순간에 카메라를 낮춘다."
+        }
+      ]
+    },
+    "events": [
+      {
+        "event": "step",
+        "data": {
+          "kind": "delta",
+          "label": "잔잔한 파도에서 ",
+          "details": [],
+          "sources": []
+        }
+      },
+      {
+        "event": "step",
+        "data": {
+          "kind": "db",
+          "label": "관광지 DB · tourism_places · 1곳",
+          "details": [
+            "해운대해수욕장"
+          ],
+          "sources": []
+        }
+      },
+      {
+        "event": "result",
+        "data": {
+          "turns": [
+            {
+              "message": "해운대해수욕장의 아침을 30초 세로 영상으로 만들어 줘.",
+              "answer": "잔잔한 파도에서 시작해 아침 햇살이 비치는 모래사장으로 이어갈게요.",
+              "steps": [
+                {
+                  "kind": "db",
+                  "label": "관광지 DB · tourism_places · 1곳",
+                  "details": [
+                    "해운대해수욕장"
+                  ],
+                  "sources": []
+                },
+                {
+                  "kind": "summary",
+                  "label": "해변의 파도와 모래 위 발자국을 한 기획안에 담았습니다.",
+                  "details": [],
+                  "sources": []
+                }
+              ],
+              "ideas": [
+                {
+                  "id": "00000000-0000-4000-8000-000000000001",
+                  "keyword": "해운대",
+                  "title": "해운대의 첫 물결",
+                  "hook": "파도가 발자국 하나를 지우는 순간에 카메라를 낮춘다.",
+                  "itinerary": [
+                    "해운대해수욕장"
+                  ]
+                }
+              ],
+              "elapsedMs": 1500
+            }
+          ],
+          "topic": "부산 해운대해수욕장의 아침을 담는 30초 세로 영상",
+          "general": false
+        }
+      }
+    ],
+    "failureExample": {
+      "event": "failure",
+      "data": 502
+    },
+    "note": "가상의 웹 출처는 만들지 않았다. SSE 중 답변 일부와 DB 결과, 마지막 기획안을 골라 실었다. failureExample은 별도 실패 사례다."
+  },
+  "start": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/production",
+    "request": {
+      "action": "start",
+      "ideaId": "00000000-0000-4000-8000-000000000001"
+    },
+    "directorOutput": {
+      "summary": "두 컷에 같은 빛과 바다 소리를 넣어 아침 해변의 분위기를 이어 갑니다.",
+      "cuts": [
+        {
+          "title": "첫 물결",
+          "place": "해운대해수욕장",
+          "prompt": "[0–6초] 물결: 모래 높이에서 옅은 아침빛을 받는 파도를 따라간다. 파도 소리만 들린다.\n[6–15초] 발자국: 하얀 거품이 발자국 하나를 지운다. 카메라는 오른쪽으로 천천히 움직인다.",
+          "reference": false
+        },
+        {
+          "title": "햇살 아래",
+          "place": "해운대해수욕장",
+          "prompt": "[0–7초] 반사광: 같은 옅은 아침빛 속에서 물이 빠진 모래 위 반사광을 따라 오른쪽으로 이동한다.\n[7–15초] 해변: 카메라를 들어 수평선과 해변을 넓게 담는다. 파도 소리를 이어 간다.",
+          "reference": false
+        }
+      ]
+    }
+  },
+  "review": {
+    "method": "GET",
+    "path": "/api/flows/{id}/studio/production",
+    "note": "응답에서 state 부분만 발췌. 세션별 CSRF 값은 제외했다.",
+    "state": {
+      "ideaId": "00000000-0000-4000-8000-000000000001",
+      "revision": "00000000-0000-4000-8000-000000000002",
+      "phase": "REVIEW",
+      "error": null,
+      "index": 0,
+      "summary": "두 컷에 같은 빛과 바다 소리를 넣어 아침 해변의 분위기를 이어 갑니다.",
+      "cuts": [
+        {
+          "title": "첫 물결",
+          "prompt": "[0–6초] 물결: 모래 높이에서 옅은 아침빛을 받는 파도를 따라간다. 파도 소리만 들린다.\n[6–15초] 발자국: 하얀 거품이 발자국 하나를 지운다. 카메라는 오른쪽으로 천천히 움직인다.",
+          "credit": null,
+          "sourceUrl": null,
+          "license": null,
+          "hash": null,
+          "missingReference": false,
+          "ready": false,
+          "stage": null,
+          "stopped": false
+        },
+        {
+          "title": "햇살 아래",
+          "prompt": "[0–7초] 반사광: 같은 옅은 아침빛 속에서 물이 빠진 모래 위 반사광을 따라 오른쪽으로 이동한다.\n[7–15초] 해변: 카메라를 들어 수평선과 해변을 넓게 담는다. 파도 소리를 이어 간다.",
+          "credit": null,
+          "sourceUrl": null,
+          "license": null,
+          "hash": null,
+          "missingReference": false,
+          "ready": false,
+          "stage": null,
+          "stopped": false
+        }
+      ],
+      "history": [],
+      "instruction": null,
+      "music": null,
+      "mode": null,
+      "direction": null,
+      "scored": false
+    }
+  },
+  "approve": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/production",
+    "request": {
+      "revision": "00000000-0000-4000-8000-000000000002",
+      "action": "approve",
+      "ideaId": "00000000-0000-4000-8000-000000000001",
+      "prompts": [
+        "[0–6초] 물결: 모래 높이에서 옅은 아침빛을 받는 파도를 따라간다. 파도 소리만 들린다.\n[6–15초] 발자국: 하얀 거품이 발자국 하나를 지운다. 카메라는 오른쪽으로 천천히 움직인다.",
+        "[0–7초] 반사광: 같은 옅은 아침빛 속에서 물이 빠진 모래 위 반사광을 따라 오른쪽으로 이동한다.\n[7–15초] 해변: 카메라를 들어 수평선과 해변을 넓게 담는다. 파도 소리를 이어 간다."
+      ],
+      "confirmed": true
+    },
+    "note": "승인 후 두 컷과 음악 제안을 병렬로 처리한다. 이후 명령은 새 revision을 조회해 이용한다."
+  },
+  "gemini": {
+    "note": "첫 번째 컷만 표시한다. 외부 모델로 전송하는 JSON을 코드의 요청 본문과 대조했다. 응답은 모의 서버가 반환할 수 있는 최소 필드다.",
+    "method": "POST",
+    "path": "/v1beta/interactions",
+    "request": {
+      "model": "gemini-omni-1.2-flash",
+      "store": true,
+      "background": true,
+      "input": [
+        {
+          "type": "text",
+          "text": "Vertical 9:16 premium promotional commercial, 15 seconds. Native dialogue and ambience only. No music, no added text.\n[0–6초] 물결: 모래 높이에서 옅은 아침빛을 받는 파도를 따라간다. 파도 소리만 들린다.\n[6–15초] 발자국: 하얀 거품이 발자국 하나를 지운다. 카메라는 오른쪽으로 천천히 움직인다."
+        }
+      ],
+      "response_format": {
+        "type": "video",
+        "aspect_ratio": "9:16",
+        "duration": "15s",
+        "resolution": "360p",
+        "delivery": "uri"
+      }
+    },
+    "response": {
+      "id": "sample_interaction_1"
+    },
+    "poll": {
+      "method": "GET",
+      "path": "/v1beta/interactions/sample_interaction_1",
+      "inProgress": {
+        "id": "sample_interaction_1",
+        "status": "in_progress"
+      },
+      "complete": {
+        "id": "sample_interaction_1",
+        "status": "completed",
+        "steps": [
+          {
+            "type": "model_output",
+            "content": [
+              {
+                "type": "video",
+                "mime_type": "video/mp4",
+                "uri": "files/sample_video_1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "finish": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/production",
+    "note": "음악 제안을 받은 후 GET으로 조회한 새 revision을 사용한다. 예시는 연주곡을 선택했다.",
+    "musicOutput": {
+      "reason": "파도 소리를 살리도록 타악기를 줄이고 두 번째 컷에서 선율을 넓힌다.",
+      "instrumental": "잔잔한 80 BPM 어쿠스틱 연주곡. 0~15초에는 낮은 피아노로 파도 소리에 여백을 둔다. 15초에 기타를 더하고 29초에 마친다.",
+      "vocal": "담백한 80 BPM 포크. 0~15초에는 기타로 시작한다. 15초에 낮은 목소리로 “물결 하나, 오늘의 시작”을 부르고 29초에 마친다."
+    },
+    "request": {
+      "action": "finish",
+      "revision": "00000000-0000-4000-8000-000000000006",
+      "ideaId": "00000000-0000-4000-8000-000000000001",
+      "mode": "INSTRUMENTAL",
+      "message": "잔잔한 80 BPM 어쿠스틱 연주곡. 0~15초에는 낮은 피아노로 파도 소리에 여백을 둔다. 15초에 기타를 더하고 29초에 마친다.",
+      "confirmed": true
+    }
+  },
+  "edit": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/edit-assistant",
+    "note": "음악을 추가하고 제작을 완료한 후, 외부 AI에 편집 제안을 요청하도록 동의한 경우다.",
+    "request": {
+      "requestId": "00000000-0000-4000-8000-000000000004",
+      "confirmed": true,
+      "input": {
+        "message": "두 번째 장면에 ‘해운대의 아침’을 넣고 그 구간 음악을 15%로 낮춰 줘.",
+        "frame": 360,
+        "cuts": [
+          {
+            "end": 360,
+            "title": "첫 물결"
+          },
+          {
+            "end": 720,
+            "title": "햇살 아래"
+          }
+        ],
+        "music": [
+          {
+            "start": 0,
+            "end": 720,
+            "volume": 32,
+            "muted": false
+          }
+        ],
+        "original": true,
+        "captionsOn": true,
+        "caption": null,
+        "durationFrames": 720
+      }
+    },
+    "response": {
+      "question": "",
+      "actions": [
+        {
+          "kind": "CAPTION",
+          "start": 360,
+          "end": 720,
+          "value": null,
+          "text": "해운대의 아침"
+        },
+        {
+          "kind": "VOLUME",
+          "start": 360,
+          "end": 720,
+          "value": 15,
+          "text": null
+        }
+      ]
+    },
+    "ambiguousResponse": {
+      "question": "어느 장면의 음악을 조절할까요?",
+      "actions": []
+    }
+  },
+  "proposal": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/youtube/proposal",
+    "request": {
+      "revision": 1,
+      "pictureVersion": null,
+      "timelineRevision": 2,
+      "burnCaptions": true,
+      "title": "해운대의 첫 물결",
+      "instruction": "아침의 바다가 드러나게 써 줘."
+    },
+    "response": {
+      "proposalId": "00000000-0000-4000-8000-000000000003",
+      "channel": "예시 채널",
+      "title": "해운대의 아침, 모래 위의 첫 물결",
+      "description": "파도가 지나간 자리에 아침 햇살이 비칩니다. #해운대 #부산 #Shorts",
+      "reason": "첫 장면의 파도와 마지막 장면의 햇살을 연결했습니다."
+    }
+  },
+  "upload": {
+    "method": "POST",
+    "path": "/api/flows/{id}/studio/youtube/upload",
+    "request": {
+      "proposalId": "00000000-0000-4000-8000-000000000003",
+      "approved": true,
+      "title": "해운대의 아침, 모래 위의 첫 물결",
+      "description": "파도가 지나간 자리에 아침 햇살이 비칩니다. #해운대 #부산 #Shorts",
+      "privacyStatus": "private",
+      "madeForKids": false,
+      "containsSyntheticMedia": true
+    },
+    "response": {
+      "videoId": "DEMO_ONLY_1",
+      "url": "https://www.youtube.com/shorts/DEMO_ONLY_1"
+    },
+    "note": "videoId와 url은 화면이 받는 형식을 설명하기 위한 가상 값이다. 실제 게시한 영상이 없다."
+  }
+}

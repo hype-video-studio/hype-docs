@@ -1,0 +1,133 @@
+﻿도구,커밋,클래스 또는 테스트 파일,통과,실패,건너뜀
+JUnit,8dc0b92,ArchitectureTest,13,0,0
+JUnit,8dc0b92,HypeBeApplicationTests,38,0,0
+JUnit,8dc0b92,auth.service.AuthServiceTest,2,0,0
+JUnit,8dc0b92,common.web.StudioDownloadsTest,3,0,0
+JUnit,8dc0b92,editor.controller.EditAssistantTest,6,0,0
+JUnit,8dc0b92,editor.controller.EditorToolsTest,7,0,0
+JUnit,8dc0b92,editor.domain.ProductionScenesTest,4,0,0
+JUnit,8dc0b92,editor.domain.StudioAudioPlacementTest,3,0,0
+JUnit,8dc0b92,editor.domain.StudioTimelineTest,7,0,0
+JUnit,8dc0b92,editor.domain.StudioVisualTest,3,0,0
+JUnit,8dc0b92,editor.service.EditorFramesTest,2,0,0
+JUnit,8dc0b92,editor.service.EditorResolutionTest,4,0,0
+JUnit,8dc0b92,editor.service.StudioExportBundleTest,1,0,0
+JUnit,8dc0b92,editor.service.StudioExportServiceTest,3,0,0
+JUnit,8dc0b92,editor.service.StudioExportTest,2,0,0
+JUnit,8dc0b92,editor.service.StudioPictureGraphTest,3,0,0
+JUnit,8dc0b92,flow.controller.LocalGalleryControllerTest,2,0,0
+JUnit,8dc0b92,flow.repository.CityPromotionCatalogTest,4,0,0
+JUnit,8dc0b92,flow.service.LocalPlaceSearchTest,3,0,0
+JUnit,8dc0b92,flow.service.LocalTravelTransportTest,3,0,0
+JUnit,8dc0b92,flow.service.OpenAiIdeaPlannerTest,5,0,0
+JUnit,8dc0b92,flow.service.TourismIdeaGeneratorTest,9,0,0
+JUnit,8dc0b92,flow.service.TravelBriefTest,3,0,0
+JUnit,8dc0b92,flow.service.TravelEvidenceTest,14,0,0
+JUnit,8dc0b92,flow.service.VideoConversationTest,2,0,0
+JUnit,8dc0b92,generation.domain.DepthCameraTest,2,0,0
+JUnit,8dc0b92,generation.domain.ExternalVideoPlanTest,6,0,0
+JUnit,8dc0b92,generation.repository.VideoQuotaTest,2,0,0
+JUnit,8dc0b92,generation.service.ExternalVideoServiceTest,3,0,0
+JUnit,8dc0b92,generation.service.GeminiOmniVideoModelTest,8,0,0
+JUnit,8dc0b92,generation.service.LocalModelInstallerTest,5,0,0
+JUnit,8dc0b92,generation.service.MotionAreaTest,5,0,0
+JUnit,8dc0b92,generation.service.WanVideoJobsTest,2,0,0
+JUnit,8dc0b92,generation.service.WanVideoModelTest,10,0,0
+JUnit,8dc0b92,production.controller.ProductionControllerTest,2,0,0
+JUnit,8dc0b92,production.service.ProductionTest,12,0,0
+JUnit,8dc0b92,project.controller.LocalProjectControllerTest,1,0,0
+JUnit,8dc0b92,project.controller.ProjectTrashTest,5,0,0
+JUnit,8dc0b92,project.dto.LocalImportTest,3,0,0
+JUnit,8dc0b92,project.service.ProjectServiceTest,2,0,0
+JUnit,8dc0b92,studio.controller.LocalMusicTest,5,0,0
+JUnit,8dc0b92,studio.controller.LocalPhotoChoicesTest,9,0,0
+JUnit,8dc0b92,studio.controller.StudioPhotoRecoveryTest,2,0,0
+JUnit,8dc0b92,studio.controller.StudioRedoTest,12,0,0
+JUnit,8dc0b92,studio.domain.SegmentPlannerTest,6,0,0
+JUnit,8dc0b92,studio.domain.ShotLightTest,11,0,0
+JUnit,8dc0b92,studio.domain.StudioScriptTest,1,0,0
+JUnit,8dc0b92,studio.service.AceStepMusicGeneratorTest,1,0,0
+JUnit,8dc0b92,studio.service.AgnesVideoProgressTest,2,0,0
+JUnit,8dc0b92,studio.service.BytePlusVideoGeneratorTest,5,0,0
+JUnit,8dc0b92,studio.service.LocalMasterTest,4,0,0
+JUnit,8dc0b92,studio.service.LocalMovieTest,7,0,0
+JUnit,8dc0b92,studio.service.LocalPhotoWorkerTest,12,0,0
+JUnit,8dc0b92,studio.service.LocalProviderFlowTest,6,0,0
+JUnit,8dc0b92,studio.service.LocalRenditionsTest,6,0,0
+JUnit,8dc0b92,studio.service.LocalScoreTest,5,0,0
+JUnit,8dc0b92,studio.service.LocalStoryboardCopyTest,3,0,0
+JUnit,8dc0b92,studio.service.LocalStoryboardTest,4,0,0
+JUnit,8dc0b92,studio.service.LocalStudioContextTest,1,0,0
+JUnit,8dc0b92,studio.service.LocalVideoWorkerTest,3,0,0
+JUnit,8dc0b92,studio.service.OpenAiScriptGeneratorTest,8,0,0
+JUnit,8dc0b92,studio.service.PhotoChoiceSecurityTest,3,0,0
+JUnit,8dc0b92,studio.service.PlacePhotosTest,10,0,0
+JUnit,8dc0b92,studio.service.PortraitCameraTest,3,0,0
+JUnit,8dc0b92,studio.service.ProviderMediaTest,4,0,0
+JUnit,8dc0b92,studio.service.StudioLocationSoundTest,2,0,0
+JUnit,8dc0b92,studio.service.StudioPhotoLinksTest,5,0,0
+JUnit,8dc0b92,studio.service.StudioReferenceFallbackTest,3,0,0
+JUnit,8dc0b92,studio.service.StudioTranscodeSlotsTest,3,0,0
+JUnit,8dc0b92,studio.service.StudioWorkerPreparationTest,4,0,0
+JUnit,8dc0b92,studio.service.StudioWorkerRecoveryTest,3,0,0
+JUnit,8dc0b92,studio.service.TravelVideoTitlesTest,4,0,0
+JUnit,8dc0b92,studio.service.VideoThumbnailTest,1,0,0
+JUnit,8dc0b92,youtube.controller.YouTubeControllerTest,1,0,0
+JUnit,8dc0b92,youtube.service.YouTubeApiTest,1,0,0
+JUnit,8dc0b92,youtube.service.YouTubeMetadataTest,1,0,0
+JUnit,8dc0b92,youtube.service.YouTubeServiceTest,2,0,0
+JUnit,8dc0b92,youtube.service.YouTubeUploaderTest,3,0,0
+Vitest,420c9f8,test/audio-editor.test.ts,5,0,0
+Vitest,420c9f8,test/caption-form.test.ts,5,0,0
+Vitest,420c9f8,test/device-depth.test.ts,2,0,0
+Vitest,420c9f8,test/device-framing.test.ts,2,0,0
+Vitest,420c9f8,test/device-installation.test.ts,5,0,0
+Vitest,420c9f8,test/device-memory.test.ts,6,0,0
+Vitest,420c9f8,test/device-model-display.test.ts,2,0,0
+Vitest,420c9f8,test/device-models.test.ts,9,0,0
+Vitest,420c9f8,test/device-motion-frame.test.ts,2,0,0
+Vitest,420c9f8,test/device-request.test.ts,3,0,0
+Vitest,420c9f8,test/device-score.test.ts,1,0,0
+Vitest,420c9f8,test/device-speech.test.ts,7,0,0
+Vitest,420c9f8,test/device-wan.test.ts,12,0,0
+Vitest,420c9f8,test/edit-assistant.test.ts,91,0,0
+Vitest,420c9f8,test/editor-draft.test.ts,8,0,0
+Vitest,420c9f8,test/editor-export.test.ts,7,0,0
+Vitest,420c9f8,test/editor-history.test.ts,3,0,0
+Vitest,420c9f8,test/editor-places.test.ts,3,0,0
+Vitest,420c9f8,test/editor-read.test.ts,6,0,0
+Vitest,420c9f8,test/editor-resource.test.ts,3,0,0
+Vitest,420c9f8,test/export-details.test.ts,5,0,0
+Vitest,420c9f8,test/external-video.test.ts,5,0,0
+Vitest,420c9f8,test/flow-ssr.test.ts,2,0,0
+Vitest,420c9f8,test/generation-time.test.ts,8,0,0
+Vitest,420c9f8,test/home-access.test.ts,6,0,0
+Vitest,420c9f8,test/local-music.test.ts,4,0,0
+Vitest,420c9f8,test/local-screening.test.ts,4,0,0
+Vitest,420c9f8,test/media-upload.test.ts,7,0,0
+Vitest,420c9f8,test/plan.test.ts,11,0,0
+Vitest,420c9f8,test/planning-stream.test.ts,2,0,0
+Vitest,420c9f8,test/project-selection.test.ts,3,0,0
+Vitest,420c9f8,test/prompt.test.ts,4,0,0
+Vitest,420c9f8,test/start-flow.test.ts,6,0,0
+Vitest,420c9f8,test/studio-generation.test.ts,7,0,0
+Vitest,420c9f8,test/studio-mutations.test.ts,2,0,0
+Vitest,420c9f8,test/studio-script.test.ts,12,0,0
+Vitest,420c9f8,test/studio-timeline.test.ts,13,0,0
+Vitest,420c9f8,test/timeline-drag.test.ts,3,0,0
+Vitest,420c9f8,test/trash.test.ts,5,0,0
+Vitest,420c9f8,test/video-result.test.ts,3,0,0
+Vitest,420c9f8,test/visual-preview.test.ts,2,0,0
+Vitest,420c9f8,test/workspace-read.test.ts,6,0,0
+Vitest,420c9f8,test/youtube-upload.test.ts,5,0,0
+Playwright / Chromium,420c9f8,test/e2e/editor.spec.ts,2,0,0
+Playwright / Chromium,420c9f8,test/e2e/home.spec.ts,6,0,0
+Playwright / Chromium,420c9f8,test/e2e/music-timing.spec.ts,1,0,0
+Playwright / Chromium,420c9f8,test/e2e/places.spec.ts,2,0,0
+Playwright / Chromium,420c9f8,test/e2e/planning-chat.spec.ts,5,0,0
+Playwright / Chromium,420c9f8,test/e2e/planning.spec.ts,3,0,0
+Playwright / Chromium,420c9f8,test/e2e/progress.spec.ts,1,0,0
+Playwright / Chromium,420c9f8,test/e2e/storyboard.spec.ts,1,0,0
+Playwright / Chromium,420c9f8,test/e2e/timeline.spec.ts,3,0,0
+Playwright / Chromium,420c9f8,test/e2e/topic-notice.spec.ts,1,0,0
+Playwright / Chromium,420c9f8,test/e2e/video-generation.spec.ts,6,0,0
